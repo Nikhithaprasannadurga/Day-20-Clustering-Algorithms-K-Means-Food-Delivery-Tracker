@@ -1,0 +1,4 @@
+cluster_id,customers,avg_orders,avg_total_spend,avg_order_value,avg_delivery_minutes,avg_rating,avg_distance_km,avg_discount_rate
+0,17239,19.086,5169.834,280.617,31.385,4.496,3.883,0.099
+1,10074,8.061,5225.939,651.153,41.956,3.995,5.538,0.42
+2,12687,5.127,1040.958,192.811,38.842,4.203,3.312,0.177

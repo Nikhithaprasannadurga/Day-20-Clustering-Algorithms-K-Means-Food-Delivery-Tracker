@@ -1,0 +1,98 @@
+{
+  "records": 40000,
+  "best_k": 3,
+  "best_silhouette": 0.33626111064163244,
+  "silhouette_scores": [
+    {
+      "k": 2,
+      "inertia": 198163.00299823863,
+      "silhouette": 0.3292602006188671
+    },
+    {
+      "k": 3,
+      "inertia": 137463.03599066273,
+      "silhouette": 0.33626111064163244
+    },
+    {
+      "k": 4,
+      "inertia": 124670.07116926578,
+      "silhouette": 0.25764855998055786
+    },
+    {
+      "k": 5,
+      "inertia": 114473.72265944083,
+      "silhouette": 0.24500150717744226
+    },
+    {
+      "k": 6,
+      "inertia": 107162.81234799864,
+      "silhouette": 0.23180437377844354
+    },
+    {
+      "k": 7,
+      "inertia": 101210.1344618687,
+      "silhouette": 0.1895419730941926
+    },
+    {
+      "k": 8,
+      "inertia": 96566.97734492517,
+      "silhouette": 0.18122052961052118
+    }
+  ],
+  "cluster_profile": [
+    {
+      "cluster_id": 0,
+      "customers": 17239,
+      "avg_orders": 19.086,
+      "avg_total_spend": 5169.834,
+      "avg_order_value": 280.617,
+      "avg_delivery_minutes": 31.385,
+      "avg_rating": 4.496,
+      "avg_distance_km": 3.883,
+      "avg_discount_rate": 0.099
+    },
+    {
+      "cluster_id": 1,
+      "customers": 10074,
+      "avg_orders": 8.061,
+      "avg_total_spend": 5225.939,
+      "avg_order_value": 651.153,
+      "avg_delivery_minutes": 41.956,
+      "avg_rating": 3.995,
+      "avg_distance_km": 5.538,
+      "avg_discount_rate": 0.42
+    },
+    {
+      "cluster_id": 2,
+      "customers": 12687,
+      "avg_orders": 5.127,
+      "avg_total_spend": 1040.958,
+      "avg_order_value": 192.811,
+      "avg_delivery_minutes": 38.842,
+      "avg_rating": 4.203,
+      "avg_distance_km": 3.312,
+      "avg_discount_rate": 0.177
+    }
+  ],
+  "timings": [
+    {
+      "generation_seconds": 0.01750229997560382,
+      "clustering_silhouette_seconds": 5.735581899993122,
+      "total_seconds": 5.753084199968725
+    },
+    {
+      "generation_seconds": 0.01480410000658594,
+      "clustering_silhouette_seconds": 5.030811799981166,
+      "total_seconds": 5.045615899987752
+    },
+    {
+      "generation_seconds": 0.01890990001265891,
+      "clustering_silhouette_seconds": 5.417510800005402,
+      "total_seconds": 5.436420700018061
+    }
+  ],
+  "median_generation_seconds": 0.01750229997560382,
+  "median_clustering_and_silhouette_seconds": 5.417510800005402,
+  "median_total_seconds": 5.436420700018061,
+  "silhouette_sample_size": 5000
+}
